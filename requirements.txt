@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+pgvector
+redis
+openai
+cohere
+langchain
+langchain-ollama
+pydantic
+pydantic-settings
+python-dotenv
+httpx
+pytest
+pytest-asyncio
